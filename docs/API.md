@@ -124,6 +124,24 @@ is `keep`, `change`, `add`, `drop` or `test`), `citation_audit`, `first_reaction
 neither}`: the sides the crowd's first posts took) and, when the report took its direction from the planner's mix,
 `expected_reaction` (`{direction, mix}`).
 
+Runs on crowd rules 2 or later also carry three more fields; they are left out of older reports:
+
+- `ready` (`{verdict, reason, questions, groups, citation_audit}`): the "Ready to send?" check, written by one more
+  planner call after the report. `verdict` is `send`, `revise` or `hold`; a report whose direction is negative is never
+  `send`. `questions` are `{question, asked_by, evidence, answer}`: hard questions the crowd asked, who asked them (camp
+  names or persona ids), the posts behind them and an answer drawn only from the text. `groups` are `{camp, grade,
+  sentiment, people, needs, evidence}`, one per camp in the report's order; `grade` (A to F) comes from the camp's
+  measured sentiment, not from the model. Missing when the check failed or the run used `--no-ready-check`.
+- `realism` (`[{id, ok, title, detail}]`): measured checks of how much the crowd behaved like a real one
+  (`one_sided_start`, `narrow_range`, `fast_agreement`, `quiet_people`, `few_voices`). A check with `ok: false` is a
+  warning; none of them change the run or the report. Empty for crowds of fewer than 5 people.
+- `baseline`: a few sentences putting `expected_reaction` next to `first_reaction`, and saying when the two disagree.
+  Written by the engine so every client shows the same words; missing when there is no `expected_reaction`.
+
+A `ready` value that does not read is left out, and a `realism` item that does not read is dropped, so neither can
+make the rest of the report unreadable. The engine, the Studio and the Mac app read a verdict with the same table:
+`send`, `revise` and `hold`, a few synonyms (`ship`, `wait` and so on), and anything else as `revise`.
+
 ## Runs
 
 ### `GET /api/health`

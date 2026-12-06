@@ -19,7 +19,7 @@
   var COUNTER = 'https://tellfold-stats.tellfold.workers.dev/hit';
 
   function countVisit() {
-    if (location.hostname !== 'narekmanukyan.github.io' || navigator.webdriver || !navigator.sendBeacon) return;
+    if (location.hostname !== 'tellfold.zoel.io' || navigator.webdriver || !navigator.sendBeacon) return;
     try {
       if (location.hash === '#no-count') localStorage.setItem('tellfold-no-count', '1');
       if (location.hash === '#count') localStorage.removeItem('tellfold-no-count');
@@ -49,7 +49,8 @@
     navigator.sendBeacon(COUNTER + '?n=' + encodeURIComponent(name) + '&s=' + encodeURIComponent(from));
   }
 
-  // The film loop autoplays muted. For people who ask for less motion it never starts (CSS shows its poster instead).
+  // The film loop plays muted, but only once it scrolls into view, so it isn't downloaded on every visit. For people
+  // who ask for less motion it never starts (CSS shows its poster instead).
   function holdFilm() {
     // Phones play the square cut (picked by <source media>); give them the matching poster too.
     if (window.matchMedia('(max-width: 759px)').matches) {
@@ -66,14 +67,10 @@
           else entry.target.pause();
         });
       }, { threshold: 0.25 });
-      document.querySelectorAll('video[autoplay]').forEach(function (v) { io.observe(v); });
+      document.querySelectorAll('video[data-autoplay]').forEach(function (v) { io.observe(v); });
       return;
     }
-    document.querySelectorAll('video[autoplay]').forEach(function (v) {
-      v.removeAttribute('autoplay');
-      v.preload = 'none';
-      v.pause();
-    });
+    document.querySelectorAll('video[data-autoplay]').forEach(function (v) { v.pause(); });
   }
 
   function revealOnScroll() {

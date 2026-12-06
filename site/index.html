@@ -3,54 +3,183 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src https://tellfold-stats.tellfold.workers.dev; media-src 'self'; font-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://tellfold-stats.tellfold.workers.dev; media-src 'self'; font-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Tellfold for Mac: see how people react before you tell them</title>
-<meta name="description" content="A free Mac app that simulates how a crowd reacts to your announcement, price change or plan, then writes a cited report, using the AI tool you already have.">
+<title>Free AI focus group for Mac: see how people react | Tellfold</title>
+<meta name="description" content="A free AI focus group on your Mac. Simulated people react to your price change, plan or announcement, and a report cites the posts behind each claim.">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#000000">
-<link rel="canonical" href="https://narekmanukyan.github.io/tellfold/">
+<link rel="canonical" href="https://tellfold.zoel.io/">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
-<link rel="preload" as="image" href="assets/img/app-window-3098.webp" imagesrcset="assets/img/app-window-1549.webp 1549w, assets/img/app-window-3098.webp 3098w" imagesizes="(max-width: 1100px) 100vw, 1040px" fetchpriority="high">
+<link rel="preload" as="image" media="(min-width: 760px)" href="assets/img/app-window-3098.webp" imagesrcset="assets/img/app-window-1549.webp 1549w, assets/img/app-window-3098.webp 3098w" imagesizes="(max-width: 1100px) 100vw, 1040px" fetchpriority="high">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Tellfold">
-<meta property="og:title" content="Tellfold for Mac: see how people react before you tell them">
-<meta property="og:description" content="A free Mac app. A crowd of simulated people reacts to your price change, new rule, plan or announcement, round by round, and folds into one answer.">
-<meta property="og:url" content="https://narekmanukyan.github.io/tellfold/">
-<meta property="og:image" content="https://narekmanukyan.github.io/tellfold/assets/img/share-1200x630.jpg">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Free AI focus group for Mac: see how people react | Tellfold">
+<meta property="og:description" content="A free AI focus group on your Mac. A crowd of simulated people reacts to your price change, new rule, plan or announcement, round by round, and folds into one answer.">
+<meta property="og:url" content="https://tellfold.zoel.io/">
+<meta property="og:image" content="https://tellfold.zoel.io/assets/img/share-1200x630.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Tellfold for Mac: see how people react before you tell them. Below the line, the app window with a finished run on a café’s price rise.">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image:alt" content="Tellfold for Mac: see how people react before you tell them. Below the line, the app window with a finished run on a café’s price rise.">
 <link rel="stylesheet" href="assets/site.css">
 <script src="assets/site.js"></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
-  "name": "Tellfold",
-  "description": "A free Mac app that simulates how a crowd of people reacts to an announcement, price change, new rule or plan, round by round, then writes a short report where every claim cites the posts behind it. It runs with an AI tool already on the Mac, such as Claude Code, Codex, Gemini CLI, Cursor or Ollama.",
-  "url": "https://narekmanukyan.github.io/tellfold/",
-  "downloadUrl": "https://github.com/NarekManukyan/tellfold/releases/latest/download/Tellfold.dmg",
-  "softwareVersion": "0.7.3",
-  "operatingSystem": "macOS 15 or later",
-  "processorRequirements": "Apple silicon",
-  "softwareRequirements": "An AI tool installed and signed in: Claude Code, Codex, Gemini CLI, Cursor, Ollama or another supported tool",
-  "applicationCategory": "BusinessApplication",
-  "isAccessibleForFree": true,
-  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-  "image": "https://narekmanukyan.github.io/tellfold/assets/img/share-1200x630.jpg",
-  "screenshot": [
-    "https://narekmanukyan.github.io/tellfold/assets/img/app-window-3098.webp",
-    "https://narekmanukyan.github.io/tellfold/assets/img/app-crowd-2640.webp",
-    "https://narekmanukyan.github.io/tellfold/assets/img/app-report-2640.webp"
-  ],
-  "author": { "@type": "Person", "name": "Narek Manukyan", "url": "https://github.com/NarekManukyan" },
-  "sameAs": ["https://github.com/NarekManukyan/tellfold"]
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://tellfold.zoel.io/#website",
+      "url": "https://tellfold.zoel.io/",
+      "name": "Tellfold",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://tellfold.zoel.io/#author"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://tellfold.zoel.io/#author",
+      "name": "Narek Manukyan",
+      "url": "https://github.com/NarekManukyan",
+      "sameAs": [
+        "https://github.com/NarekManukyan"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://tellfold.zoel.io/#app",
+      "name": "Tellfold",
+      "alternateName": "Tellfold for Mac",
+      "description": "A free AI focus group for Mac. Tellfold simulates how a crowd of people reacts to an announcement, price change, new rule or plan, round by round, then writes a short report where every claim cites the posts behind it. It runs with an AI tool already on the Mac, such as Claude Code, Codex, Gemini CLI, Cursor or Ollama.",
+      "url": "https://tellfold.zoel.io/",
+      "mainEntityOfPage": {
+        "@id": "https://tellfold.zoel.io/#website"
+      },
+      "downloadUrl": "https://github.com/NarekManukyan/tellfold/releases/latest/download/Tellfold.dmg",
+      "installUrl": "https://tellfold.zoel.io/#install",
+      "softwareVersion": "0.7.3",
+      "operatingSystem": "macOS 15 or later",
+      "processorRequirements": "Apple silicon",
+      "softwareRequirements": "An AI tool installed and signed in: Claude Code, Codex, Gemini CLI, Cursor, Ollama or another supported tool",
+      "applicationCategory": "BusinessApplication",
+      "inLanguage": "en",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://tellfold.zoel.io/#install"
+      },
+      "featureList": [
+        "Simulates a crowd of AI people reacting round by round",
+        "Report where every claim cites the posts behind it",
+        "Interview any simulated person after the run",
+        "Compare two drafts against the same crowd",
+        "Build the crowd from your own customer reviews or survey answers",
+        "Export reports as PDF or a single web page",
+        "Use from Claude Code, Cursor and other MCP tools"
+      ],
+      "image": "https://tellfold.zoel.io/assets/img/share-1200x630.jpg",
+      "screenshot": [
+        {
+          "@type": "ImageObject",
+          "url": "https://tellfold.zoel.io/assets/img/app-window-3098.webp",
+          "width": 3098,
+          "height": 2022,
+          "caption": "Tellfold window with a finished run on a café price rise"
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://tellfold.zoel.io/assets/img/app-crowd-2640.webp",
+          "width": 2640,
+          "height": 1390,
+          "caption": "A round of the café run in the crowd view"
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://tellfold.zoel.io/assets/img/app-report-2640.webp",
+          "width": 2640,
+          "height": 1680,
+          "caption": "The cited report for the café run"
+        }
+      ],
+      "author": {
+        "@id": "https://tellfold.zoel.io/#author"
+      },
+      "publisher": {
+        "@id": "https://tellfold.zoel.io/#author"
+      },
+      "sameAs": [
+        "https://github.com/NarekManukyan/tellfold",
+        "https://www.producthunt.com/products/tellfold"
+      ]
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is Tellfold?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tellfold is a free AI focus group for Mac. You give it a price change, a new rule, a plan or an announcement. A crowd of simulated people reads it and talks it over for a few rounds, then Tellfold writes a short report where every claim cites the posts behind it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is Tellfold free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. It’s free to download and free to use, and there’s no Tellfold account. The AI calls go through an AI tool you already have, so bigger runs use more of your plan with that tool."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What do I need to run it?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A Mac with Apple silicon on macOS 15 or later, and one AI tool installed and signed in: Claude Code, Codex, Gemini CLI, Cursor, Ollama and more. The simulation engine ships inside the app, so there’s no Python to set up."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where do my documents go?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Only to the AI tool you choose. Every run stays on your Mac. When you add customer reviews or survey answers, names, emails and phone numbers are taken out on your Mac before anything is sent."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How accurate is it?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It’s a rehearsal, not a poll. On 43 real announcements whose outcome is known, it called the overall mood right 69% of the time, and 77% on 13 newer cases it was never tuned on. On those, asking the same AI directly did at least as well on the mood. Run a question two or three times before you trust the answer."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I use it from Claude Code?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. You can start a run, read the report or question the crowd from Claude Code, Cursor and other MCP tools, and those runs show up in the app too."
+      }
+    }
+  ]
 }
 </script>
 </head>
@@ -96,18 +225,18 @@
 
 <section class="hero" aria-labelledby="hero-title">
   <div class="hero-copy">
-    <img class="hero-icon" src="assets/img/app-icon-256.webp" srcset="assets/img/app-icon-256.webp 1x, assets/img/app-icon-512.webp 2x" width="112" height="112" alt="">
-    <p class="hero-name">Tellfold for Mac</p>
+    <img class="hero-icon" fetchpriority="high" src="assets/img/app-icon-256.webp" srcset="assets/img/app-icon-256.webp 1x, assets/img/app-icon-512.webp 2x" width="112" height="112" alt="">
+    <p class="hero-name">Tellfold for Mac · a&nbsp;free AI focus&nbsp;group</p>
     <h1 id="hero-title"><span class="w">See</span> <span class="w">how</span> <span class="w">people</span> <span class="w">react</span> <span class="w">before</span> <span class="w">you</span> <span class="w">tell&nbsp;them.</span></h1>
-    <p class="lede">Give it a price change, a new rule, a plan or an announcement. A crowd of simulated people reads it, talks it over for a few rounds, and folds into one answer.</p>
+    <p class="lede">Tellfold is an AI focus group that runs on your Mac. Give it a price change, a new rule, a plan or an announcement. A crowd of simulated people reads it, talks it over for a few rounds, and folds into one answer: a short report where every claim cites the posts behind it.</p>
     <div class="actions">
       <a data-count="download-hero" class="pill" href="https://github.com/NarekManukyan/tellfold/releases/latest/download/Tellfold.dmg">Download for Mac</a>
       <a data-count="sponsor-hero" class="more" href="https://github.com/sponsors/NarekManukyan">Sponsor on GitHub<svg class="chev" aria-hidden="true" focusable="false"><use href="#i-chevron"/></svg></a>
     </div>
-    <p class="reqs">Free. macOS 15 or later on Apple silicon, with an AI tool signed in: Claude Code, Codex, Gemini CLI, Cursor, Ollama and more.</p>
+    <p class="reqs">Free. macOS 15 or later on Apple silicon. Runs with the AI tool you already have signed in: Claude Code, Codex, Gemini CLI, Cursor, Ollama and more.</p>
   </div>
   <figure class="hero-shot">
-    <img class="shot" src="assets/img/app-window-3098.webp" srcset="assets/img/app-window-1549.webp 1549w, assets/img/app-window-3098.webp 3098w" sizes="(max-width: 1100px) 100vw, 1040px" width="3098" height="2022" fetchpriority="high" alt="The Tellfold app showing a finished run. Question: How will regular customers react to the new prices and the Tuesday closing? Verdict: Regulars broadly accept Linden &amp; Rye’s price rise and Tuesday closure, medium confidence. 7 of 9 individual regulars’ first posts were favourable; the one objection is about Tuesday. Twelve people, four rounds, fourteen posts, final sentiment +0.55. Below, the crowd split into five camps and a sentiment chart rising from +0.40 to +0.62 and settling at +0.55.">
+    <img class="shot" src="assets/img/app-window-3098.webp" srcset="assets/img/app-window-1549.webp 1549w, assets/img/app-window-3098.webp 3098w" sizes="(max-width: 1100px) 100vw, 1040px" width="3098" height="2022" fetchpriority="high" alt="Tellfold, an AI focus group app for Mac, showing a finished run. Question: How will regular customers react to the new prices and the Tuesday closing? Verdict: Regulars broadly accept Linden &amp; Rye’s price rise and Tuesday closure, medium confidence. 7 of 9 individual regulars’ first posts were favourable; the one objection is about Tuesday. Twelve people, four rounds, fourteen posts, final sentiment +0.55. Below, the crowd split into five camps and a sentiment chart rising from +0.40 to +0.62 and settling at +0.55.">
     <figcaption>A run on the Linden &amp; Rye café example, made with Tellfold. Twelve simulated people, four rounds.</figcaption>
   </figure>
 </section>
@@ -115,7 +244,7 @@
 <section class="run" id="run" aria-labelledby="run-title">
   <div class="section-head reveal">
     <h2 id="run-title">Twelve people. Four rounds. One&nbsp;answer.</h2>
-    <p class="section-lede">This is the café run in the picture above, round by round. Every person, post and number here comes from it.</p>
+    <p class="section-lede">This is the café run in the picture above, round by round. The people are simulated; every post and number here comes from the run.</p>
   </div>
   <div class="run-track" data-scene="run" data-steps="5" data-step="4">
     <div class="run-pin">
@@ -240,7 +369,7 @@
 
 <section class="uses" id="uses" aria-labelledby="uses-title">
   <div class="section-head reveal">
-    <h2 id="uses-title">Try it on anything people will have an opinion about.</h2>
+    <h2 id="uses-title">Test anything people will have an opinion about.</h2>
     <p class="section-lede">Shops, schools, councils, teams, clubs, landlords, apps. If a group of people will hear about it, Tellfold can rehearse how they take it.</p>
   </div>
   <ul class="uses-list reveal">
@@ -250,12 +379,16 @@
     <li><p class="use-who">A workplace</p><p class="use-q">How will the team react to three office days a week?</p></li>
     <li><p class="use-who">A landlord or housing co‑op</p><p class="use-q">Will tenants accept a rent increase that pays for new repairs?</p></li>
     <li><p class="use-who">A club or charity</p><p class="use-q">Will members agree to a higher fee for a new clubhouse?</p></li>
+    <li><p class="use-who">An app or online product</p><p class="use-q">How will subscribers react to a new price?</p></li>
+    <li><p class="use-who">A product team</p><p class="use-q">Which of two launch announcements lands better?</p></li>
+    <li><p class="use-who">A newsletter or community</p><p class="use-q">Will readers accept ads in the free edition?</p></li>
   </ul>
+  <p class="uses-more reveal"><a class="more" href="test-a-price-increase/">See a full run: testing a café’s price increase<svg class="chev" aria-hidden="true" focusable="false"><use href="#i-chevron"/></svg></a></p>
 </section>
 
 <section class="how" id="how" aria-labelledby="how-title">
   <div class="section-head reveal">
-    <h2 id="how-title">Three questions in. One answer out.</h2>
+    <h2 id="how-title">How it works: three questions in, one answer out.</h2>
     <p class="section-lede">A run takes a few minutes and keeps going in the background. Watch every round, or come back to the answer.</p>
   </div>
 
@@ -299,10 +432,10 @@
 <section class="film" id="film" aria-labelledby="film-title">
   <div class="section-head reveal">
     <h2 id="film-title">Watch a run fold into an answer.</h2>
-    <p class="section-lede">A café’s price rise, talked over round by round, then the Mossbook report with every claim tied to a post. Every post and number here comes from a real run.</p>
+    <p class="section-lede">A café’s price rise, talked over round by round, then the report from a second run, on a made-up app’s new pricing, with every claim tied to a post. Every post and number here comes from a real run.</p>
   </div>
   <figure class="film-frame reveal">
-    <video class="film-video" autoplay muted loop playsinline preload="metadata" width="1280" height="720" poster="assets/video/tellfold-loop-poster.webp" data-poster-narrow="assets/video/tellfold-loop-square-poster.webp" aria-describedby="film-caption">
+    <video class="film-video" data-autoplay muted loop playsinline preload="none" width="1280" height="720" poster="assets/video/tellfold-loop-poster.webp" data-poster-narrow="assets/video/tellfold-loop-square-poster.webp" aria-describedby="film-caption">
       <source src="assets/video/tellfold-loop-square.webm" type="video/webm" media="(max-width: 759px)">
       <source src="assets/video/tellfold-loop-square.mp4" type="video/mp4" media="(max-width: 759px)">
       <source src="assets/video/tellfold-loop.webm" type="video/webm">
@@ -312,7 +445,7 @@
       <source srcset="assets/video/tellfold-loop-square-poster.webp" media="(max-width: 759px)" width="720" height="720">
       <img class="film-still" src="assets/video/tellfold-loop-poster.webp" width="1280" height="720" loading="lazy" alt="Eight simulated people around a ring in round 3 of the Linden &amp; Rye café run. The feed shows Tomás replying to Dean about softening the price rise for regulars, and the mood line rises from −0.15 to +0.70.">
     </picture>
-    <figcaption id="film-caption">Silent, 20 seconds, on repeat. The Linden &amp; Rye café run, then the Mossbook report. The people are simulated.</figcaption>
+    <figcaption id="film-caption">Silent, 20 seconds, on repeat. The Linden &amp; Rye café run, then the report from a run on a made-up app’s pricing. The people are simulated.</figcaption>
   </figure>
 </section>
 
@@ -352,7 +485,7 @@
 
 <section class="crowd" id="crowd" aria-labelledby="crowd-title">
   <div class="section-head reveal">
-    <h2 id="crowd-title">A crowd that looks like your&nbsp;audience.</h2>
+    <h2 id="crowd-title">An AI focus group that looks like your&nbsp;audience.</h2>
     <p class="section-lede">Tellfold works out who your news affects and builds the crowd from them. Give it what your own customers have said, and the people in the run are written from that.</p>
   </div>
   <ul class="features reveal">
@@ -368,7 +501,7 @@
 
 <section class="compare" id="compare" aria-labelledby="compare-title">
   <div class="section-head reveal">
-    <h2 id="compare-title">Try it two ways before you pick&nbsp;one.</h2>
+    <h2 id="compare-title">Test two drafts before you pick&nbsp;one.</h2>
     <p class="section-lede">One run is a single sample. Run a second draft past the same people, check whether the answer holds up, or see what would have happened if something had gone differently.</p>
   </div>
   <ul class="features reveal">
@@ -381,7 +514,7 @@
 </section>
 
 <section class="honest" aria-labelledby="honest-title">
-  <h2 id="honest-title" class="visually-hidden">Where it runs and what it isn’t</h2>
+  <h2 id="honest-title" class="visually-hidden">Where it runs, and how accurate an AI focus group is</h2>
   <div class="note reveal">
     <svg class="nicon" aria-hidden="true" focusable="false"><use href="#i-laptop"/></svg>
     <h3>Runs on your Mac, with what you already have.</h3>
@@ -391,14 +524,28 @@
     <svg class="nicon" aria-hidden="true" focusable="false"><use href="#i-theatre"/></svg>
     <h3>A rehearsal, not a poll.</h3>
     <p>Think of it as a focus group on your Mac, but the people are simulated by AI, not real. They tend to be more polite and more reasonable than a real crowd, twenty of them is a town meeting rather than the whole town, and results vary from run to run. Every report says so.</p>
-    <p>We tested it on <span class="count" data-to="43">43</span> real announcements whose outcome is known, and it called the overall mood right 69% of the time. On 13 newer cases it was never tuned on, it got 77%. On those, asking the same AI directly did at least as well on the mood and found more of the objections real people raised. <a href="https://github.com/NarekManukyan/tellfold/blob/main/docs/ACCURACY.md">Every result is public</a>.</p>
+    <p>We tested it on <span class="count" data-to="43">43</span> real announcements whose outcome is known, and it called the overall mood right 69% of the time. On 13 newer cases it was never tuned on, it got 77%. On those, asking the same AI directly did at least as well on the mood and found more of the objections real people raised. Every result is public: <a href="https://github.com/NarekManukyan/tellfold/blob/main/docs/ACCURACY.md">see all 43 test cases and results</a>.</p>
     <p>Use it to think through reactions before real people have them, and run a question two or three times before you trust the answer.</p>
   </div>
 </section>
 
+<section class="faq" id="questions" aria-labelledby="faq-title">
+  <div class="section-head reveal">
+    <h2 id="faq-title">Questions about Tellfold</h2>
+  </div>
+  <dl class="faq-list reveal">
+    <div><dt>What is Tellfold?</dt><dd>Tellfold is a free AI focus group for Mac. You give it a price change, a new rule, a plan or an announcement. A crowd of simulated people reads it and talks it over for a few rounds, then Tellfold writes a short report where every claim cites the posts behind it.</dd></div>
+    <div><dt>Is Tellfold free?</dt><dd>Yes. It’s free to download and free to use, and there’s no Tellfold account. The AI calls go through an AI tool you already have, so bigger runs use more of your plan with that tool.</dd></div>
+    <div><dt>What do I need to run it?</dt><dd>A Mac with Apple silicon on macOS 15 or later, and one AI tool installed and signed in: Claude Code, Codex, Gemini CLI, Cursor, Ollama and more. The simulation engine ships inside the app, so there’s no Python to set up.</dd></div>
+    <div><dt>Where do my documents go?</dt><dd>Only to the AI tool you choose. Every run stays on your Mac. When you add customer reviews or survey answers, names, emails and phone numbers are taken out on your Mac before anything is sent.</dd></div>
+    <div><dt>How accurate is it?</dt><dd>It’s a rehearsal, not a poll. On 43 real announcements whose outcome is known, it called the overall mood right 69% of the time, and 77% on 13 newer cases it was never tuned on. On those, asking the same AI directly did at least as well on the mood. Run a question two or three times before you trust the answer.</dd></div>
+    <div><dt>Can I use it from Claude Code?</dt><dd>Yes. You can start a run, read the report or question the crowd from Claude Code, Cursor and other MCP tools, and those runs show up in the app too.</dd></div>
+  </dl>
+</section>
+
 <section class="install" id="install" aria-labelledby="install-title">
   <div class="section-head reveal">
-    <h2 id="install-title">Install.</h2>
+    <h2 id="install-title">Install Tellfold on your&nbsp;Mac.</h2>
   </div>
   <div class="install-grid reveal">
     <ol class="install-steps">
@@ -432,6 +579,8 @@
   <div class="foot-row">
     <a class="brand brand-foot" href="./"><svg class="brand-fan" aria-hidden="true" focusable="false"><use href="#fan"/></svg>Tellfold</a>
     <ul class="foot-links">
+      <li><a href="test-a-price-increase/">Test a price increase</a></li>
+      <li><a href="mirofish-alternative/">MiroFish alternative</a></li>
       <li><a href="https://github.com/NarekManukyan/tellfold">GitHub</a></li>
       <li><a data-count="sponsor-footer" href="https://github.com/sponsors/NarekManukyan">Sponsor</a></li>
       <li><a data-count="download-footer" href="https://github.com/NarekManukyan/tellfold/releases/latest/download/Tellfold.dmg">Download</a></li>

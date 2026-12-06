@@ -1,0 +1,21 @@
+# Tellfold
+
+> Tellfold is a free AI focus group for Mac. It simulates how a crowd of people reacts to an announcement, price change, new rule or plan before you send it, then writes a short report where every claim cites the simulated posts behind it.
+
+- Price: free. No account.
+- Platform: macOS 15 or later on Apple silicon.
+- Requires: one AI tool installed and signed in (Claude Code, Codex, Gemini CLI, Cursor, Ollama or another supported tool). Documents go only to the AI tool the user picks; runs stay on the Mac.
+- For: shops and cafés, schools, councils, workplaces, landlords and housing co-ops, clubs and charities, app and product teams.
+- Also usable from Claude Code, Cursor and other MCP tools.
+- It is a rehearsal, not a poll: the people are simulated. Accuracy tests on real announcements are published.
+
+## Pages
+- [Website](https://tellfold.zoel.io/)
+- [Test a price increase before you announce it](https://tellfold.zoel.io/test-a-price-increase/)
+- [MiroFish alternative for Mac](https://tellfold.zoel.io/mirofish-alternative/)
+- [Accuracy tests](https://github.com/NarekManukyan/tellfold/blob/main/docs/ACCURACY.md)
+
+## Links
+- [Download Tellfold.dmg](https://github.com/NarekManukyan/tellfold/releases/latest/download/Tellfold.dmg)
+- [GitHub](https://github.com/NarekManukyan/tellfold)
+- [Product Hunt](https://www.producthunt.com/products/tellfold)

@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://tellfold-stats.tellfold.workers.dev; media-src 'self'; font-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>MiroFish alternative for Mac: no Docker, no API keys | Tellfold</title>
+<meta name="description" content="How Tellfold, a free Mac app, compares with MiroFish and MiroShark for simulating how a crowd reacts: setup, privacy, cost, features, and where Tellfold is behind.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#000000">
+<link rel="canonical" href="https://tellfold.zoel.io/mirofish-alternative/">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="manifest" href="../site.webmanifest">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Tellfold">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="MiroFish alternative for Mac: no Docker, no API keys | Tellfold">
+<meta property="og:description" content="How Tellfold, a free Mac app, compares with MiroFish and MiroShark for simulating how a crowd reacts: setup, privacy, cost, features, and where Tellfold is behind.">
+<meta property="og:url" content="https://tellfold.zoel.io/mirofish-alternative/">
+<meta property="og:image" content="https://tellfold.zoel.io/assets/img/share-1200x630.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Tellfold for Mac: see how people react before you tell them.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://tellfold.zoel.io/mirofish-alternative/",
+      "url": "https://tellfold.zoel.io/mirofish-alternative/",
+      "name": "MiroFish alternative for Mac: no Docker, no API keys | Tellfold",
+      "description": "How Tellfold, a free Mac app, compares with MiroFish and MiroShark for simulating how a crowd reacts: setup, privacy, cost, features, and where Tellfold is behind.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://tellfold.zoel.io/#website"
+      },
+      "about": {
+        "@id": "https://tellfold.zoel.io/#app"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Tellfold",
+          "item": "https://tellfold.zoel.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "MiroFish alternative",
+          "item": "https://tellfold.zoel.io/mirofish-alternative/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="fan" viewBox="30 30 196 196"><path d="M76.73 194.5L214 194.5L209.45 159.97L76.86 195.5A23 23 0 0 1 76.73 194.5Z"/><path d="M75.05 188.74L207.64 153.21L194.31 121.03L75.44 189.67A23 23 0 0 1 75.05 188.74Z"/><path d="M71.94 183.6L190.81 114.97L169.61 87.34L72.55 184.4A23 23 0 0 1 71.94 183.6Z"/><path d="M67.6 179.45L164.66 82.39L137.03 61.19L68.4 180.06A23 23 0 0 1 67.6 179.45Z"/><path d="M62.33 176.56L130.97 57.69L98.79 44.36L63.26 176.95A23 23 0 0 1 62.33 176.56Z"/><path d="M56.5 175.14L92.03 42.55L57.5 38L57.5 175.27A23 23 0 0 1 56.5 175.14Z"/><circle cx="54" cy="198" r="16"/></symbol>
+  <symbol id="i-chevron" viewBox="0 0 16 16"><path d="M6 3.5 10.5 8 6 12.5"/></symbol>
+</svg>
+
+<header class="nav-bar">
+  <nav class="nav" aria-label="Primary">
+    <a class="brand" href="../"><svg class="brand-fan" aria-hidden="true" focusable="false"><use href="#fan"/></svg>Tellfold</a>
+    <ul class="nav-links">
+      <li class="nav-wide"><a href="../#uses">What it’s for</a></li>
+      <li class="nav-wide"><a href="../#how">How it works</a></li>
+      <li class="nav-wide"><a href="../#questions">Questions</a></li>
+      <li class="nav-wide"><a href="https://github.com/NarekManukyan/tellfold">GitHub</a></li>
+      <li><a data-count="download-nav-mirofish" class="pill pill-small" href="https://github.com/NarekManukyan/tellfold/releases/latest/download/Tellfold.dmg">Download</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+<article class="article">
+  <div class="article-inner">
+    <p class="kicker">Comparison</p>
+    <h1>A MiroFish alternative for Mac, with no Docker or API&nbsp;keys.</h1>
+    <p class="article-lede">MiroFish and its fork MiroShark simulate how a crowd of AI agents reacts to a document, then write a prediction report. Tellfold does the same job as a free Mac app that runs on the AI tool you already have. Here’s how they differ, including where Tellfold is behind.</p>
+
+    <h2>At a glance</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th scope="col"></th><th scope="col">MiroFish</th><th scope="col">MiroShark</th><th scope="col">Tellfold</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">What it is</th><td>Self-hosted web app (Node and Python, or Docker)</td><td>Self-hosted web app, or hosted runs at miroshark.xyz</td><td>A signed Mac app you drag to Applications</td></tr>
+          <tr><th scope="row">What you set up</th><td>An LLM API key and a Zep Cloud key, plus a dev toolchain or Docker</td><td>Clone the repo, add an OpenRouter key, run the script (it starts Neo4j)</td><td>Nothing beyond one AI tool you’re signed in to: Claude Code, Codex, Gemini CLI, Cursor, Ollama and more</td></tr>
+          <tr><th scope="row">Cost</th><td>Free (AGPL-3.0), plus API usage. Third-party hosting from €19.90 a month</td><td>Free to self-host (AGPL-3.0), plus API usage. Hosted: about $1 a run, paid in USDC</td><td>Free, no account. Runs use your existing AI tool’s plan</td></tr>
+          <tr><th scope="row">Where your documents go</th><td>To the LLM provider and to Zep Cloud</td><td>Self-hosted: whichever model you choose</td><td>Only to the AI tool you choose. Runs stay on your Mac</td></tr>
+          <tr><th scope="row">Runs on</th><td>Anywhere Docker runs</td><td>Anywhere Docker runs, or a browser</td><td>Macs with Apple silicon, macOS 15 or later</td></tr>
+          <tr><th scope="row">Breaking news mid-run</th><td>Yes (variables “from a God’s-eye view”)</td><td>Yes (Director Mode)</td><td>Yes</td></tr>
+          <tr><th scope="row">Branching and comparing</th><td>—</td><td>Counterfactual branching</td><td>Compare two drafts against the same people; branch from any round</td></tr>
+          <tr><th scope="row">Report</th><td>Prediction report and chat with agents</td><td>Cited report, agent chat, share cards</td><td>Report where every claim cites posts, with each quote checked against the run; interview anyone</td></tr>
+          <tr><th scope="row">Use from an AI agent</th><td>—</td><td>MCP server</td><td>MCP: start runs and read reports from Claude Code, Cursor and other tools</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="small">MiroFish and MiroShark details come from their public repositories and sites (<a href="https://github.com/666ghj/MiroFish">MiroFish</a>, <a href="https://github.com/nikmcfly/MiroFish-Offline">MiroFish-Offline</a>, <a href="https://github.com/MiroShark/MiroShark">MiroShark</a>), checked in November 2026. A dash means we found nothing documented. They change often, so check them yourself.</p>
+
+    <h2>If you want MiroFish without the cloud</h2>
+    <p><a href="https://github.com/nikmcfly/MiroFish-Offline">MiroFish-Offline</a> swaps the cloud services for Neo4j and Ollama, so everything stays local. Its documentation lists at least 16 GB of RAM and a GPU with 10 GB of video memory, and it runs through Docker Compose. Tellfold can also run fully on your Mac with Ollama, or use Claude Code or another tool you already pay for, without Docker or a database to manage.</p>
+
+    <h2>When MiroFish or MiroShark is the better pick</h2>
+    <ul>
+      <li>You’re on Linux or Windows, or want to run simulations on a server.</li>
+      <li>You want big crowds. MiroShark advertises 100+ agents; Tellfold runs small crowds, around 20 people in its built-in examples.</li>
+      <li>You want to change the engine itself, or need an open-source licence.</li>
+      <li>You want hosted runs anyone can open in a browser, a prediction market, or share cards.</li>
+    </ul>
+
+    <h2>When Tellfold is the better pick</h2>
+    <ul>
+      <li>You’re on a Mac and don’t want to set up Docker, a graph database or API keys.</li>
+      <li>You already pay for Claude Code, Codex, Gemini CLI or Cursor, or run Ollama, and want to use that.</li>
+      <li>The announcement is private and should go only to the AI you picked.</li>
+      <li>You’re testing everyday news in plain language, like a <a href="../test-a-price-increase/">price increase</a>, a new school rule or a change at work, and want to compare two drafts.</li>
+      <li>You want to check the report: every claim cites the posts behind it, and quotes are checked against the run before you see them.</li>
+    </ul>
+
+    <h2>How accurate are they?</h2>
+    <p>As of November 2026 we couldn’t find published accuracy tests for MiroFish or MiroShark. Tellfold’s are public: on 43 real announcements whose outcome is known, it called the overall mood right 69% of the time, and 77% on 13 newer cases it was never tuned on. On those, asking the same AI directly did at least as well on the mood. <a href="https://github.com/NarekManukyan/tellfold/blob/main/docs/ACCURACY.md">Every case and result is here</a>. Treat any of these tools as a rehearsal, not a poll.</p>
+    <div class="actions">
+      <a data-count="download-mirofish" class="pill" href="https://github.com/NarekManukyan/tellfold/releases/latest/download/Tellfold.dmg">Download Tellfold for Mac</a>
+      <a class="more" href="../">How Tellfold works<svg class="chev" aria-hidden="true" focusable="false"><use href="#i-chevron"/></svg></a>
+    </div>
+    <p class="small">Free. macOS 15 or later on Apple silicon, with an AI tool signed in: Claude Code, Codex, Gemini CLI, Cursor, Ollama and more.</p>
+  </div>
+</article>
+</main>
+
+<footer class="foot">
+  <div class="foot-row">
+    <a class="brand brand-foot" href="../"><svg class="brand-fan" aria-hidden="true" focusable="false"><use href="#fan"/></svg>Tellfold</a>
+    <ul class="foot-links">
+      <li><a href="../test-a-price-increase/">Test a price increase</a></li>
+      <li><a href="../mirofish-alternative/">MiroFish alternative</a></li>
+      <li><a href="https://github.com/NarekManukyan/tellfold">GitHub</a></li>
+      <li><a data-count="download-footer-mirofish" href="https://github.com/NarekManukyan/tellfold/releases/latest/download/Tellfold.dmg">Download</a></li>
+    </ul>
+  </div>
+  <p class="legal">© 2026 Narek Manukyan. All rights reserved. The source is public to read; no licence is granted.</p>
+  <p class="legal">This site counts page views and Download clicks per day, and the app counts its update checks per day and version. No cookies, no IP addresses, nothing that identifies you.</p>
+</footer>
+</body>
+</html>
