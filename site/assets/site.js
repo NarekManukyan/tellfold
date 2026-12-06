@@ -97,7 +97,7 @@
     var track = document.querySelector('[data-scene="run"]');
     if (!track || !root.classList.contains('motion')) return;
     var starts = [0.08, 0.3, 0.52, 0.74]; // how far through the pinned stretch steps 1 to 4 begin
-    var moods = [null, null, '+0.40', '+0.62', '+0.55', '+0.55']; // indexed by step + 1, from the run's round_stats
+    var moods = [null, null, '+0.03', '−0.14', '−0.26', '−0.26']; // indexed by step + 1, from the run's round_stats
     var mood = track.querySelector('.mood-val');
     var totals = track.querySelectorAll('.stats dd');
     var nav = parseFloat(getComputedStyle(root).getPropertyValue('--nav-h')) || 52;
@@ -205,7 +205,7 @@
     var began = null;
     el.countRun = run;
     el.setAttribute('data-final', end);
-    el.textContent = sign + from.toFixed(places);
+    el.textContent = (sign + from.toFixed(places)).replace('-', '−');
     setTimeout(function () { requestAnimationFrame(frame); }, delay);
 
     function frame(now) {
@@ -213,7 +213,7 @@
       if (began === null) began = now;
       var k = Math.min(1, (now - began) / 900);
       var eased = 1 - Math.pow(1 - k, 3);
-      el.textContent = k < 1 ? sign + (from + (to - from) * eased).toFixed(places) : end;
+      el.textContent = k < 1 ? (sign + (from + (to - from) * eased).toFixed(places)).replace('-', '−') : end;
       if (k < 1) requestAnimationFrame(frame);
     }
   }

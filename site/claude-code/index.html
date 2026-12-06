@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://tellfold-stats.tellfold.workers.dev; media-src 'self'; font-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Claude Code focus group: simulate users | Tellfold</title>
+<meta name="description" content="Add tellfold mcp to Claude Code or Cursor, then test a changelog or launch post on a crowd of simulated users from the terminal. Free Mac app.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#000000">
+<link rel="canonical" href="https://tellfold.zoel.io/claude-code/">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="manifest" href="../site.webmanifest">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Tellfold">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Claude Code focus group: simulate users | Tellfold">
+<meta property="og:description" content="Add tellfold mcp to Claude Code or Cursor, then test a changelog or launch post on a crowd of simulated users from the terminal. Free Mac app.">
+<meta property="og:url" content="https://tellfold.zoel.io/claude-code/">
+<meta property="og:image" content="https://tellfold.zoel.io/assets/img/share-1200x630.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Tellfold for Mac: see how people react before you tell them.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://tellfold.zoel.io/claude-code/",
+      "url": "https://tellfold.zoel.io/claude-code/",
+      "name": "Claude Code focus group: simulate users | Tellfold",
+      "description": "Add tellfold mcp to Claude Code or Cursor, then test a changelog or launch post on a crowd of simulated users from the terminal. Free Mac app.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://tellfold.zoel.io/#website"
+      },
+      "about": {
+        "@id": "https://tellfold.zoel.io/#app"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Tellfold",
+          "item": "https://tellfold.zoel.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Claude Code",
+          "item": "https://tellfold.zoel.io/claude-code/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="fan" viewBox="30 30 196 196"><path d="M76.73 194.5L214 194.5L209.45 159.97L76.86 195.5A23 23 0 0 1 76.73 194.5Z"/><path d="M75.05 188.74L207.64 153.21L194.31 121.03L75.44 189.67A23 23 0 0 1 75.05 188.74Z"/><path d="M71.94 183.6L190.81 114.97L169.61 87.34L72.55 184.4A23 23 0 0 1 71.94 183.6Z"/><path d="M67.6 179.45L164.66 82.39L137.03 61.19L68.4 180.06A23 23 0 0 1 67.6 179.45Z"/><path d="M62.33 176.56L130.97 57.69L98.79 44.36L63.26 176.95A23 23 0 0 1 62.33 176.56Z"/><path d="M56.5 175.14L92.03 42.55L57.5 38L57.5 175.27A23 23 0 0 1 56.5 175.14Z"/><circle cx="54" cy="198" r="16"/></symbol>
+  <symbol id="i-chevron" viewBox="0 0 16 16"><path d="M6 3.5 10.5 8 6 12.5"/></symbol>
+</svg>
+
+<header class="nav-bar">
+  <nav class="nav" aria-label="Primary">
+    <a class="brand" href="../"><svg class="brand-fan" aria-hidden="true" focusable="false"><use href="#fan"/></svg>Tellfold</a>
+    <ul class="nav-links">
+      <li class="nav-wide"><a href="../#uses">What it’s for</a></li>
+      <li class="nav-wide"><a href="../#how">How it works</a></li>
+      <li class="nav-wide"><a href="../#questions">Questions</a></li>
+      <li class="nav-wide"><a href="https://github.com/NarekManukyan/tellfold">GitHub</a></li>
+      <li><a data-count="download-nav-claude-code" class="pill pill-small" href="https://github.com/NarekManukyan/tellfold/releases/latest/download/Tellfold.dmg">Download</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+<article class="article">
+  <div class="article-inner">
+    <p class="kicker">Guide · Claude Code and Cursor</p>
+    <h1>Run a focus group from Claude&nbsp;Code.</h1>
+    <p class="article-lede">Tellfold, a free Mac app, ships an MCP server, <code>tellfold mcp</code>. Add it to Claude Code or Cursor and you can ask how users will take a changelog, a pricing change or a launch post without leaving the terminal: a crowd of simulated users reacts to the text, and a report comes back with the posts behind each claim.</p>
+    <div class="answer-box">
+      <p><strong>Install Tellfold for Mac, then add its MCP server with one command: <code>claude mcp add --scope user tellfold -- /Applications/<wbr>Tellfold.app/<wbr>Contents/<wbr>Resources/<wbr>engine/<wbr>tellfold mcp</code>.</strong></p>
+      <p>Claude Code can then start a simulation of how users react to your text, wait for it and read the cited report, and every run also shows up in the Tellfold app.</p>
+    </div>
+
+    <h2>What you need</h2>
+    <ul>
+      <li>A Mac with Apple silicon on macOS 15 or later, with <a href="../#install">Tellfold installed</a> in Applications. The <code>tellfold</code> binary ships inside the app, and the <code>mcp</code> command needs Tellfold 0.5.0 or later.</li>
+      <li>One AI tool installed and signed in, such as the Claude Code CLI. The simulated people run on the tool chosen in Tellfold’s Settings › Agents. <code>tellfold runtimes</code> lists what Tellfold finds.</li>
+    </ul>
+    <p>There’s no Tellfold account and no API key to add. The text goes only to the AI tool you chose, and runs are saved in the app’s runs folder, by default <code>~/Library/<wbr>Application Support/<wbr>Tellfold/<wbr>runs</code>.</p>
+
+    <h2>Add it to Claude Code</h2>
+    <p>Add the server for every project, then check that it’s connected:</p>
+    <div class="table-wrap">
+<pre>claude mcp add --scope user tellfold -- /Applications/Tellfold.app/Contents/Resources/engine/tellfold mcp
+claude mcp list</pre>
+    </div>
+    <p>Then add the <code>tellfold-simulate</code> skill, which tells Claude when to use the tools, what size of run to start and how to sum up the result. It’s in the <a href="https://github.com/NarekManukyan/tellfold/tree/main/integrations/claude-code">integrations/claude-code</a> folder of the repository. From a copy of the repository:</p>
+    <div class="table-wrap">
+<pre>mkdir -p ~/.claude/skills
+cp -R integrations/claude-code/skills/tellfold-simulate ~/.claude/skills/</pre>
+    </div>
+    <p>To share it with a team, copy the folder into a project’s <code>.claude/skills/</code> instead.</p>
+
+    <h2>Add it to Cursor</h2>
+    <p>Add the server to <code>~/.cursor/mcp.json</code> (every project) or <code>.cursor/mcp.json</code> (one project):</p>
+    <div class="table-wrap">
+<pre>{
+  "mcpServers": {
+    "tellfold": {
+      "command": "/Applications/Tellfold.app/Contents/Resources/engine/tellfold",
+      "args": ["mcp"]
+    }
+  }
+}</pre>
+    </div>
+    <p>Then turn it on under Cursor Settings › MCP. Claude Desktop takes the same block in <code>~/Library/<wbr>Application Support/<wbr>Claude/<wbr>claude_desktop_config.json</code>; restart it afterwards. Any other client that starts stdio servers works the same way: the command is the binary, the argument is <code>mcp</code>.</p>
+
+    <h2>Test a changelog from the terminal</h2>
+    <p>Start Claude Code in a project with a changelog and ask:</p>
+    <blockquote><p>Simulate how our users will react to the 3.0 entry in CHANGELOG.md.</p></blockquote>
+    <p>Claude starts a small run, waits for it (a few minutes), and sums up the report: the likely reaction, the main objection with the posts behind it, and edits worth making. Then ask for a second draft:</p>
+    <blockquote><p>Rewrite it to lead with what stays free, and compare the two versions on the same crowd.</p></blockquote>
+    <p>Behind those two prompts, a typical session goes like this:</p>
+    <ol>
+      <li><code>start_simulation</code> with a question such as “How will existing users react to per-seat pricing?”, the file, and a small crowd: 8 people over 3 rounds for a quick read. It answers with a run id at once.</li>
+      <li><code>wait_for_run</code> waits at most 120 seconds per call and reports progress, so Claude calls it again until the run is finished.</li>
+      <li><code>get_report</code> returns the report. On newer runs it includes the “Ready to send?” verdict (send, revise or hold), the questions to prepare for and an A-to-F grade for each group.</li>
+      <li><code>ask_crowd</code> answers a follow-up question about the outcome, citing posts, and <code>interview_person</code> asks one person why they said what they said.</li>
+      <li><code>compare_drafts</code> shows a rewrite to the same people, and <code>get_study</code> returns the cited comparison once both runs have ended.</li>
+    </ol>
+    <p>A launch post or pricing change that matters is worth a bigger run, around 16 people over 5 rounds. Bigger runs take longer and use more of your AI tool’s plan.</p>
+
+    <h2>Every tool</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th scope="col">Tool</th><th scope="col">What it does</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row"><code>start_simulation</code></th><td>Starts a run from text or files (.md, .markdown, .txt or .pdf) with a question; answers with a run id at once</td></tr>
+          <tr><th scope="row"><code>preview_material</code></th><td>Shows what would be sent of your own audience material, such as reviews or survey answers, after names and contact details are removed</td></tr>
+          <tr><th scope="row"><code>get_run_status</code></th><td>The run’s state, round and rough progress</td></tr>
+          <tr><th scope="row"><code>wait_for_run</code></th><td>Waits until the run finishes, at most 120 seconds per call</td></tr>
+          <tr><th scope="row"><code>get_report</code></th><td>The cited report, as Markdown or JSON</td></tr>
+          <tr><th scope="row"><code>list_runs</code></th><td>Runs, newest first</td></tr>
+          <tr><th scope="row"><code>list_people</code></th><td>The simulated people of a run, with their stance</td></tr>
+          <tr><th scope="row"><code>ask_crowd</code></th><td>A question about the outcome; the answer cites posts</td></tr>
+          <tr><th scope="row"><code>interview_person</code></th><td>A question to one person, who answers in character</td></tr>
+          <tr><th scope="row"><code>inject_event</code></th><td>Breaking news at a round that hasn’t started yet</td></tr>
+          <tr><th scope="row"><code>stop_run</code></th><td>Stops a run and keeps what it has so far</td></tr>
+          <tr><th scope="row"><code>compare_drafts</code></th><td>Tests two versions of a text on the same crowd</td></tr>
+          <tr><th scope="row"><code>get_study</code></th><td>The cited comparison of two drafts, or what held across repeats</td></tr>
+          <tr><th scope="row"><code>check_run</code></th><td>Runs a finished run again with the same people and other random seeds, and writes what held</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="small">The full reference, with every option, is in <a href="https://github.com/NarekManukyan/tellfold/blob/main/docs/MCP.md">docs/MCP.md</a>.</p>
+
+    <h2>If it doesn’t work</h2>
+    <ul>
+      <li><strong>The client says the server failed to start.</strong> Run <code>/Applications/<wbr>Tellfold.app/<wbr>Contents/<wbr>Resources/<wbr>engine/<wbr>tellfold mcp</code> yourself and read the error. An older binary answers <code>No such command 'mcp'</code>; update Tellfold.</li>
+      <li><strong>Runs fail at once.</strong> The AI tool in Settings › Agents is missing or signed out. <code>/Applications/<wbr>Tellfold.app/<wbr>Contents/<wbr>Resources/<wbr>engine/<wbr>tellfold runtimes</code> shows what Tellfold finds.</li>
+      <li><strong>Runs take long.</strong> Every person decides in every round. Fewer people and rounds are faster and use less of your plan.</li>
+    </ul>
+
+    <h2>What the result is, and isn’t</h2>
+    <p>The users in a run are simulated. They tend to be more polite and reasonable than a real crowd, and results vary from run to run, so treat a run as a rehearsal of the arguments people may raise, not a forecast. On 13 real announcements it was never tuned on, Tellfold called the overall reaction right in 77% of runs, while asking the same model directly got 88%. <a href="../accuracy/">The accuracy page</a> has the details. For a worked example, see <a href="../test-an-announcement/">a full run on a school’s announcement</a>, or <a href="../ai-focus-group/">what an AI focus group can and can’t tell you</a>.</p>
+    <div class="actions">
+      <a data-count="download-claude-code" class="pill" href="https://github.com/NarekManukyan/tellfold/releases/latest/download/Tellfold.dmg">Download Tellfold for Mac</a>
+      <a class="more" href="../#install">How to install<svg class="chev" aria-hidden="true" focusable="false"><use href="#i-chevron"/></svg></a>
+    </div>
+    <p class="small">Free. macOS 15 or later on Apple silicon, with an AI tool signed in: Claude Code, Codex, Gemini CLI, Cursor, Ollama and more. <a href="../">How Tellfold works</a>.</p>
+  </div>
+</article>
+</main>
+
+<footer class="foot">
+  <div class="foot-row">
+    <a class="brand brand-foot" href="../"><svg class="brand-fan" aria-hidden="true" focusable="false"><use href="#fan"/></svg>Tellfold</a>
+    <ul class="foot-links">
+      <li><a href="../ai-focus-group/">AI focus group</a></li>
+      <li><a href="../test-a-price-increase/">Test a price increase</a></li>
+      <li><a href="../test-an-announcement/">Test an announcement</a></li>
+      <li><a href="../claude-code/">Claude Code</a></li>
+      <li><a href="../mirofish-alternative/">MiroFish alternative</a></li>
+      <li><a href="../accuracy/">Accuracy</a></li>
+      <li><a href="../changelog/">Release notes</a></li>
+      <li><a href="https://github.com/NarekManukyan/tellfold">GitHub</a></li>
+      <li><a data-count="download-footer-claude-code" href="https://github.com/NarekManukyan/tellfold/releases/latest/download/Tellfold.dmg">Download</a></li>
+    </ul>
+  </div>
+  <p class="legal">© 2026 Narek Manukyan. All rights reserved. The source is public to read; no licence is granted.</p>
+  <p class="legal">This site counts page views and Download clicks per day, and the app counts its update checks per day and version. No cookies, no IP addresses, nothing that identifies you.</p>
+</footer>
+</body>
+</html>

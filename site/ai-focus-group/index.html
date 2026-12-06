@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://tellfold-stats.tellfold.workers.dev; media-src 'self'; font-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>AI focus group: what it can and can’t tell you | Tellfold</title>
+<meta name="description" content="A free AI focus group on your Mac: simulated people react to your draft and a report cites their posts. What it’s good for, and where it falls short.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#000000">
+<link rel="canonical" href="https://tellfold.zoel.io/ai-focus-group/">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="manifest" href="../site.webmanifest">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Tellfold">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="AI focus group: what it can and can’t tell you | Tellfold">
+<meta property="og:description" content="A free AI focus group on your Mac: simulated people react to your draft and a report cites their posts. What it’s good for, and where it falls short.">
+<meta property="og:url" content="https://tellfold.zoel.io/ai-focus-group/">
+<meta property="og:image" content="https://tellfold.zoel.io/assets/img/share-1200x630.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Tellfold for Mac: see how people react before you tell them.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://tellfold.zoel.io/ai-focus-group/",
+      "url": "https://tellfold.zoel.io/ai-focus-group/",
+      "name": "AI focus group: what it can and can’t tell you | Tellfold",
+      "description": "A free AI focus group on your Mac: simulated people react to your draft and a report cites their posts. What it’s good for, and where it falls short.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://tellfold.zoel.io/#website"
+      },
+      "about": {
+        "@id": "https://tellfold.zoel.io/#app"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Tellfold",
+          "item": "https://tellfold.zoel.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "AI focus group",
+          "item": "https://tellfold.zoel.io/ai-focus-group/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="fan" viewBox="30 30 196 196"><path d="M76.73 194.5L214 194.5L209.45 159.97L76.86 195.5A23 23 0 0 1 76.73 194.5Z"/><path d="M75.05 188.74L207.64 153.21L194.31 121.03L75.44 189.67A23 23 0 0 1 75.05 188.74Z"/><path d="M71.94 183.6L190.81 114.97L169.61 87.34L72.55 184.4A23 23 0 0 1 71.94 183.6Z"/><path d="M67.6 179.45L164.66 82.39L137.03 61.19L68.4 180.06A23 23 0 0 1 67.6 179.45Z"/><path d="M62.33 176.56L130.97 57.69L98.79 44.36L63.26 176.95A23 23 0 0 1 62.33 176.56Z"/><path d="M56.5 175.14L92.03 42.55L57.5 38L57.5 175.27A23 23 0 0 1 56.5 175.14Z"/><circle cx="54" cy="198" r="16"/></symbol>
+  <symbol id="i-chevron" viewBox="0 0 16 16"><path d="M6 3.5 10.5 8 6 12.5"/></symbol>
+</svg>
+
+<header class="nav-bar">
+  <nav class="nav" aria-label="Primary">
+    <a class="brand" href="../"><svg class="brand-fan" aria-hidden="true" focusable="false"><use href="#fan"/></svg>Tellfold</a>
+    <ul class="nav-links">
+      <li class="nav-wide"><a href="../#uses">What it’s for</a></li>
+      <li class="nav-wide"><a href="../#how">How it works</a></li>
+      <li class="nav-wide"><a href="../#questions">Questions</a></li>
+      <li class="nav-wide"><a href="https://github.com/NarekManukyan/tellfold">GitHub</a></li>
+      <li><a data-count="download-nav-focus-group" class="pill pill-small" href="https://github.com/NarekManukyan/tellfold/releases/latest/download/Tellfold.dmg">Download</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+<article class="article">
+  <div class="article-inner">
+    <p class="kicker">Explainer</p>
+    <h1>What an AI focus group can and can’t tell&nbsp;you.</h1>
+    <p class="article-lede">An AI focus group swaps the room of recruited people for simulated ones. That makes it quick and cheap to run before every announcement, and it also sets hard limits on what the answer means. Here is how Tellfold, a free one for Mac, works, what it’s good for, and where it falls short.</p>
+    <div class="answer-box">
+      <p><strong>An AI focus group is a crowd of simulated people, written by an AI model, who read your draft and react to it, so you hear the likely objections before real people raise them.</strong></p>
+      <p>Tellfold runs one free on your Mac with an AI tool you already have: the people post and reply to each other for a few rounds, and a report cites the posts behind every claim.</p>
+    </div>
+
+    <h2>How it works</h2>
+    <p>You give Tellfold a price change, a new rule, a plan or an announcement, and the question you need answered. Before anyone posts, it works out which groups of people the text affects, what it changes for each of them, and how they’re likely to lean at first. Then it writes a cast of people across those groups, each with a private stance and a memory.</p>
+    <p>Round by round they post, reply, repost, like and follow. You can drop breaking news into a later round and see whether the mood turns. If you have real customer reviews, survey answers or emails, add them and the people are written from what your audience actually said; names, emails and phone numbers are taken out on your Mac first.</p>
+    <figure class="figure">
+      <img src="../assets/img/app-crowd-3098.webp" srcset="../assets/img/app-crowd-1549.webp 1549w, ../assets/img/app-crowd-3098.webp 3098w" sizes="(max-width: 800px) 100vw, 760px" width="3098" height="2022" loading="lazy" alt="The Crowd view in the last round of the café run. The crowd graph groups people into four camps: Back the changes, Supportive but want answers, Squeezed, buying less, and Worried about Tuesday closing, with reply lines between them. On the right, the round 6 feed: Bertrand, Edith and Daniel answer the café’s “on our list” reply and ask for a plain yes or no on a second card option. Below, a timeline from r0 to r6 with the round 3 event marked.">
+      <figcaption>The crowd in the last round of the café example that ships with Tellfold. Every person in it is simulated.</figcaption>
+    </figure>
+    <p>When the rounds are done, the report leads with a verdict, how sure it is, and why. Every claim cites the posts and people behind it, and each quote is checked against the run before you see it. You can interview anyone in the crowd afterwards.</p>
+    <figure class="figure">
+      <img src="../assets/img/app-report-3098.webp" srcset="../assets/img/app-report-1549.webp 1549w, ../assets/img/app-report-3098.webp 3098w" sizes="(max-width: 800px) 100vw, 760px" width="3098" height="2022" loading="lazy" alt="The Report view: Mixed reaction: regulars accept the prices but want a second card option. A Ready to send? box says Revise before sending: the €12 card only suits daily drinkers, so pensioners, students and bread buyers get nothing, citing posts such as #16, #33 and #11. The summary cites @hugo_filter_daily, @nina_early_shift, @edith_alder_st and @selin_school_run. The prediction box says all 180 citations were checked against the posts. Medium confidence.">
+      <figcaption>The report for that run. The numbers in brackets point to the simulated posts behind each claim.</figcaption>
+    </figure>
+
+    <h2>What it can tell you</h2>
+    <ul>
+      <li><strong>The objections people are likely to raise.</strong> The report lists every distinct objection and who raised it, so the one person who spotted a real problem isn’t lost behind the loudest voices.</li>
+      <li><strong>Who pushes back, and why.</strong> The crowd splits into camps, and each camp gets a grade and a line on what it would need.</li>
+      <li><strong>Whether the text is ready to send.</strong> A “Ready to send?” check says send, revise or hold, with the hardest questions to prepare for and a reply drawn only from your own text.</li>
+      <li><strong>Which of two drafts lands better.</strong> Edit the text and run it past the same people. A short comparison says which draft did better, citing posts from both.</li>
+      <li><strong>What to change.</strong> Every report ends with a few concrete steps, each tied to the posts it rests on.</li>
+    </ul>
+    <p>For a full worked example, see <a href="../test-an-announcement/">a run on a school’s phone-free letter</a> or <a href="../test-a-price-increase/">a run on a café’s price increase</a>.</p>
+
+    <h2>What it can’t tell you</h2>
+    <ul>
+      <li><strong>How many real people will react which way.</strong> It’s a rehearsal, not a poll. The people are simulated by AI, not real, and they tend to be more polite and more reasonable than a real crowd.</li>
+      <li><strong>How a big crowd behaves.</strong> Twenty people over six rounds is a town meeting, not the internet. Tellfold can’t model press coverage, virality, organised campaigns or the politics of whoever makes the decision.</li>
+      <li><strong>The overall mood better than asking the AI directly.</strong> On 13 real announcements it was never tuned on, Tellfold called the overall reaction right in 77% of runs. Asking the same model once, with no crowd, got 88%, and found more of the objections real people raised. The <a href="../accuracy/">accuracy page</a> has every number.</li>
+      <li><strong>The same answer every time.</strong> Results vary from run to run. Run a question two or three times before you trust the answer, or use “Check it”, which reruns it with the same people and says what held.</li>
+      <li><strong>What quiet people think.</strong> People who never post can drift away without anyone noticing, in a simulation or in real life.</li>
+    </ul>
+    <p>So use it to think through reactions before real people have them, and to find the gaps in a draft. Then test what matters with real people.</p>
+
+    <h2>Free, and on your Mac</h2>
+    <p>Tellfold is free to download and free to use, and there’s no Tellfold account. It runs with an AI tool you already have signed in: Claude Code, Codex, Gemini CLI, Cursor, Ollama and more. Your documents go only to the AI tool you choose, and every run stays on your Mac. Bigger runs use more of that tool’s plan.</p>
+    <p>If you work in a terminal, you can also start runs from Claude Code or Cursor: see <a href="../claude-code/">Tellfold for Claude Code</a>. Comparing tools? See <a href="../mirofish-alternative/">how Tellfold compares with MiroFish and MiroShark</a>.</p>
+    <div class="actions">
+      <a data-count="download-focus-group" class="pill" href="https://github.com/NarekManukyan/tellfold/releases/latest/download/Tellfold.dmg">Download Tellfold for Mac</a>
+      <a class="more" href="../#install">How to install<svg class="chev" aria-hidden="true" focusable="false"><use href="#i-chevron"/></svg></a>
+    </div>
+    <p class="small">Free. macOS 15 or later on Apple silicon, with an AI tool signed in: Claude Code, Codex, Gemini CLI, Cursor, Ollama and more. <a href="../">How Tellfold works</a>.</p>
+  </div>
+</article>
+</main>
+
+<footer class="foot">
+  <div class="foot-row">
+    <a class="brand brand-foot" href="../"><svg class="brand-fan" aria-hidden="true" focusable="false"><use href="#fan"/></svg>Tellfold</a>
+    <ul class="foot-links">
+      <li><a href="../ai-focus-group/">AI focus group</a></li>
+      <li><a href="../test-a-price-increase/">Test a price increase</a></li>
+      <li><a href="../test-an-announcement/">Test an announcement</a></li>
+      <li><a href="../claude-code/">Claude Code</a></li>
+      <li><a href="../mirofish-alternative/">MiroFish alternative</a></li>
+      <li><a href="../accuracy/">Accuracy</a></li>
+      <li><a href="../changelog/">Release notes</a></li>
+      <li><a href="https://github.com/NarekManukyan/tellfold">GitHub</a></li>
+      <li><a data-count="download-footer-focus-group" href="https://github.com/NarekManukyan/tellfold/releases/latest/download/Tellfold.dmg">Download</a></li>
+    </ul>
+  </div>
+  <p class="legal">© 2026 Narek Manukyan. All rights reserved. The source is public to read; no licence is granted.</p>
+  <p class="legal">This site counts page views and Download clicks per day, and the app counts its update checks per day and version. No cookies, no IP addresses, nothing that identifies you.</p>
+</footer>
+</body>
+</html>

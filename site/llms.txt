@@ -13,7 +13,11 @@
 - [Website](https://tellfold.zoel.io/)
 - [Test a price increase before you announce it](https://tellfold.zoel.io/test-a-price-increase/)
 - [MiroFish alternative for Mac](https://tellfold.zoel.io/mirofish-alternative/)
-- [Accuracy tests](https://github.com/NarekManukyan/tellfold/blob/main/docs/ACCURACY.md)
+- [What an AI focus group can and can't tell you](https://tellfold.zoel.io/ai-focus-group/)
+- [Test an announcement before you send it](https://tellfold.zoel.io/test-an-announcement/)
+- [Use Tellfold from Claude Code and Cursor](https://tellfold.zoel.io/claude-code/)
+- [Accuracy tests](https://tellfold.zoel.io/accuracy/)
+- [Release notes](https://tellfold.zoel.io/changelog/)
 
 ## Links
 - [Download Tellfold.dmg](https://github.com/NarekManukyan/tellfold/releases/latest/download/Tellfold.dmg)
