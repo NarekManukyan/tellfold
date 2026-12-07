@@ -9,39 +9,49 @@ Two pieces let Claude Code ask Tellfold how people will react to a changelog, a 
 
 The full tool list and the setup for Claude Desktop and Cursor are in [docs/MCP.md](../../docs/MCP.md).
 
-## 1. Get the `tellfold` binary
+## Install the plugin
 
-The Mac app carries the binary:
+The Tellfold plugin adds both pieces at once. Install the [Mac app](https://tellfold.zoel.io) into Applications first:
+the plugin starts the `tellfold` binary inside it. Then, in Claude Code:
 
-```sh
-/Applications/Tellfold.app/Contents/Resources/engine/tellfold --version
+```text
+/plugin marketplace add NarekManukyan/tellfold
+/plugin install tellfold@tellfold
 ```
+
+`/mcp` should then list `plugin:tellfold:tellfold` as connected. Runs are saved in the Mac app's runs folder, so they
+also show up in the app.
 
 Tellfold runs the simulated people on an AI tool you already have installed and signed in to, such as the Claude Code
 CLI. `tellfold runtimes` lists what it finds; the choice is saved in the Mac app's Settings › Agents (or
 `~/Library/Application Support/Tellfold/settings.json`).
 
-## 2. Add the MCP server
+## Or set it up by hand
 
-For every project (user scope):
+Use this if the app is somewhere other than `/Applications`, or you built the binary yourself.
 
-```sh
-claude mcp add --scope user tellfold -- /Applications/Tellfold.app/Contents/Resources/engine/tellfold mcp
-```
+1. Find the binary. The Mac app carries it:
 
-Use the path of your own build if you built it. `claude mcp list` should then show `tellfold` as connected. Runs
-are saved in the Mac app's runs folder, so they also show up in the app.
+   ```sh
+   /Applications/Tellfold.app/Contents/Resources/engine/tellfold --version
+   ```
 
-## 3. Add the skill
+2. Add the MCP server for every project (user scope), with your own path if it differs:
 
-Copy the skill folder into your personal skills (or into a project's `.claude/skills/` to share it with the team):
+   ```sh
+   claude mcp add --scope user tellfold -- /Applications/Tellfold.app/Contents/Resources/engine/tellfold mcp
+   ```
 
-```sh
-mkdir -p ~/.claude/skills
-cp -R integrations/claude-code/skills/tellfold-simulate ~/.claude/skills/
-```
+   `claude mcp list` should then show `tellfold` as connected.
 
-## 4. Try it
+3. Copy the skill into your personal skills (or into a project's `.claude/skills/` to share it with the team):
+
+   ```sh
+   mkdir -p ~/.claude/skills
+   cp -R integrations/claude-code/skills/tellfold-simulate ~/.claude/skills/
+   ```
+
+## Try it
 
 Start Claude Code in a project with a changelog and ask:
 

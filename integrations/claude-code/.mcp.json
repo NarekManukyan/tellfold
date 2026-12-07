@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tellfold": {
+      "command": "/Applications/Tellfold.app/Contents/Resources/engine/tellfold",
+      "args": ["mcp"]
+    }
+  }
+}

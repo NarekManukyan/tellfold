@@ -52,7 +52,7 @@ Tellfold has no account and no server. Your documents go only to the AI tool you
 
 Tellfold is free to download and use. If it helped you, [sponsoring it on GitHub](https://github.com/sponsors/NarekManukyan) pays for the time that goes into it. Questions and bug reports are welcome in [Issues](https://github.com/NarekManukyan/tellfold/issues).
 
-Tellfold can also be used from other tools. [docs/MCP.md](docs/MCP.md) sets it up as an MCP server for Claude Code, Claude Desktop and Cursor, so an assistant can test a changelog or an announcement for you, and [integrations/claude-code](integrations/claude-code/README.md) has a ready-made Claude Code skill. [docs/API.md](docs/API.md) documents the local HTTP API the app and the MCP server use.
+Tellfold can also be used from other tools. [docs/MCP.md](docs/MCP.md) sets it up as an MCP server for Claude Code, Claude Desktop and Cursor, so an assistant can test a changelog or an announcement for you, and the Tellfold plugin for Claude Code adds the MCP server and a ready-made skill in one step (`/plugin marketplace add NarekManukyan/tellfold`, then `/plugin install tellfold@tellfold`; see [integrations/claude-code](integrations/claude-code/README.md)). [docs/API.md](docs/API.md) documents the local HTTP API the app and the MCP server use.
 
 ## About this repository
 

@@ -6,6 +6,15 @@
     <description>Tellfold updates</description>
 <language>en</language>
     <item>
+      <title>Tellfold 0.8.0</title>
+      <pubDate>Mon, 07 Dec 2026 04:25:53 +0000</pubDate>
+      <sparkle:version>210</sparkle:version>
+      <sparkle:shortVersionString>0.8.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:releaseNotesLink>https://tellfold.zoel.io/releases/0.8.0.md</sparkle:releaseNotesLink>
+      <enclosure url="https://github.com/NarekManukyan/tellfold/releases/download/v0.8.0/Tellfold.dmg" type="application/octet-stream" sparkle:edSignature="Zn+XLZPrf7KDTulv+DHqQZcnXS6a3hnXT9NEiEMvs0ZDhO1uiKCBTsEV8Rk+U+Ih9SNL8+pHdm/NTa6TyhDEAA==" length="11847702" />
+    </item>
+    <item>
       <title>Tellfold 0.7.3</title>
       <pubDate>Tue, 17 Nov 2026 14:20:00 +0000</pubDate>
       <sparkle:version>203</sparkle:version>

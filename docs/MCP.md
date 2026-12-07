@@ -35,13 +35,22 @@ The examples below use that path.
 
 ### Claude Code
 
+The Tellfold plugin adds the MCP server and the `tellfold-simulate` skill in one step:
+
+```text
+/plugin marketplace add NarekManukyan/tellfold
+/plugin install tellfold@tellfold
+```
+
+To add only the MCP server by hand instead:
+
 ```sh
 claude mcp add --scope user tellfold -- /Applications/Tellfold.app/Contents/Resources/engine/tellfold mcp
 claude mcp list
 ```
 
 Then add the `tellfold-simulate` skill, which tells Claude when and how to use the tools: see
-[integrations/claude-code](../integrations/claude-code/README.md).
+[integrations/claude-code](../integrations/claude-code/README.md). The plugin includes both.
 
 ### Claude Desktop
 

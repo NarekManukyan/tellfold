@@ -6,7 +6,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://tellfold-stats.tellfold.workers.dev; media-src 'self'; font-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Tellfold release notes: every update | Tellfold</title>
-<meta name="description" content="What changed in each update of Tellfold for Mac, newest first, from 0.7.3 back to 0.1.0, with links to the GitHub releases.">
+<meta name="description" content="What changed in each update of Tellfold for Mac, newest first, from 0.8.0 back to 0.1.0, with links to the GitHub releases.">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#000000">
 <link rel="canonical" href="https://tellfold.zoel.io/changelog/">
@@ -18,7 +18,7 @@
 <meta property="og:site_name" content="Tellfold">
 <meta property="og:locale" content="en_US">
 <meta property="og:title" content="Tellfold release notes: every update | Tellfold">
-<meta property="og:description" content="What changed in each update of Tellfold for Mac, newest first, from 0.7.3 back to 0.1.0, with links to the GitHub releases.">
+<meta property="og:description" content="What changed in each update of Tellfold for Mac, newest first, from 0.8.0 back to 0.1.0, with links to the GitHub releases.">
 <meta property="og:url" content="https://tellfold.zoel.io/changelog/">
 <meta property="og:image" content="https://tellfold.zoel.io/assets/img/share-1200x630.jpg">
 <meta property="og:image:type" content="image/jpeg">
@@ -37,7 +37,7 @@
       "@id": "https://tellfold.zoel.io/changelog/",
       "url": "https://tellfold.zoel.io/changelog/",
       "name": "Tellfold release notes: every update | Tellfold",
-      "description": "What changed in each update of Tellfold for Mac, newest first, from 0.7.3 back to 0.1.0, with links to the GitHub releases.",
+      "description": "What changed in each update of Tellfold for Mac, newest first, from 0.8.0 back to 0.1.0, with links to the GitHub releases.",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://tellfold.zoel.io/#website"
@@ -95,10 +95,23 @@
     <h1>Tellfold release&nbsp;notes.</h1>
     <p class="article-lede">What changed in each update of Tellfold for Mac, newest first. Updates arrive inside the app, so you don’t need to download a new copy to get them.</p>
     <div class="answer-box">
-      <p><strong>The latest version is Tellfold 0.7.3, released on 17 November 2026, in which the report states good or bad news plainly instead of hedging.</strong></p>
+      <p><strong>The latest version is Tellfold 0.8.0, released on 7 December 2026, in which the report says whether your text is ready to send and lists the questions to prepare for.</strong></p>
       <p>Tellfold checks for updates about once a day, and they arrive inside the app; to check now, choose Tellfold › Check for Updates….</p>
     </div>
     <p class="small">GitHub has a release page for 0.7.1 and later, linked under each of those versions. Earlier versions are listed here only. All releases: <a href="https://github.com/NarekManukyan/tellfold/releases">github.com/NarekManukyan/tellfold/releases</a>.</p>
+
+    <h2 id="v0-8-0">Tellfold 0.8.0</h2>
+    <p class="small">Released 7 December 2026. <a href="https://github.com/NarekManukyan/tellfold/releases/tag/v0.8.0">Release on GitHub</a></p>
+    <ul>
+      <li><strong>Ready to send?</strong> The report now ends with a verdict on your text: send it, revise it first, or hold it. It gives the reason in a sentence or two, citing the posts behind it. A crowd that reacted badly never gets “send”. The verdict shows at the top of the report, on the Overview tab next to the confidence, and in the web Studio.</li>
+      <li><strong>Questions to prepare for.</strong> The report lists the 3 to 6 hardest questions the crowd asked, who asked each one, and the posts behind it. Each comes with a suggested answer taken only from your text. When your text has no answer, the report says what you still have to decide.</li>
+      <li><strong>A grade for each group.</strong> Every camp in the crowd gets a grade from A to F, worked out from how its posts actually read, plus what that camp would need to come round.</li>
+      <li><strong>How real was this crowd?</strong> Five checks run on the posts themselves: whether everyone started on one side, whether opinions covered a range, whether people agreed too fast, how many never posted, and whether a few voices wrote most of the posts. They only warn; they never change the run or the answer.</li>
+      <li><strong>What the model expected on its own.</strong> The report shows the reaction the AI model predicted before the crowd ran, next to what the crowd actually did, so you can see what the simulation added.</li>
+      <li><strong>New built-in examples.</strong> The café price rise and the school phone ban examples were run again with this version, so they show all of the above.</li>
+      <li>The ready check is one more AI call per run. <code>tellfold run --no-ready-check</code> skips it, and <code>tellfold report RUN_DIR</code> adds all of the above to a run made with 0.7.0 or later. Older runs don’t change.</li>
+      <li>PDFs you add as documents are read with an updated PDF library that fixes a security issue in the old one.</li>
+    </ul>
 
     <h2 id="v0-7-3">Tellfold 0.7.3</h2>
     <p class="small">Released 17 November 2026. <a href="https://github.com/NarekManukyan/tellfold/releases/tag/v0.7.3">Release on GitHub</a></p>

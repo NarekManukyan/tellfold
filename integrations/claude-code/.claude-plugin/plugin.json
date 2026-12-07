@@ -1,0 +1,10 @@
+{
+  "name": "tellfold",
+  "displayName": "Tellfold",
+  "version": "0.8.0",
+  "description": "Simulate how users, customers or a community will react to a changelog, a pricing change or any announcement before it ships. Needs the Tellfold Mac app.",
+  "author": { "name": "Tellfold", "url": "https://tellfold.zoel.io" },
+  "homepage": "https://tellfold.zoel.io",
+  "repository": "https://github.com/NarekManukyan/tellfold",
+  "keywords": ["announcements", "changelog", "pricing", "feedback", "simulation", "focus group"]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "tellfold",
+  "owner": {
+    "name": "Tellfold",
+    "url": "https://tellfold.zoel.io"
+  },
+  "description": "Tellfold for Claude Code: test how people will react to an announcement before it ships.",
+  "plugins": [
+    {
+      "name": "tellfold",
+      "source": "./integrations/claude-code",
+      "description": "Simulate how users, customers or a community will react to a changelog, a pricing change or any announcement before it ships. Needs the Tellfold Mac app."
+    }
+  ]
+}

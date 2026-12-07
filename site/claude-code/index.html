@@ -95,7 +95,7 @@
     <h1>Run a focus group from Claude&nbsp;Code.</h1>
     <p class="article-lede">Tellfold, a free Mac app, ships an MCP server, <code>tellfold mcp</code>. Add it to Claude Code or Cursor and you can ask how users will take a changelog, a pricing change or a launch post without leaving the terminal: a crowd of simulated users reacts to the text, and a report comes back with the posts behind each claim.</p>
     <div class="answer-box">
-      <p><strong>Install Tellfold for Mac, then add its MCP server with one command: <code>claude mcp add --scope user tellfold -- /Applications/<wbr>Tellfold.app/<wbr>Contents/<wbr>Resources/<wbr>engine/<wbr>tellfold mcp</code>.</strong></p>
+      <p><strong>Install Tellfold for Mac, then add the Tellfold plugin in Claude Code: <code>/plugin marketplace add NarekManukyan/<wbr>tellfold</code>, then <code>/plugin install tellfold@tellfold</code>.</strong></p>
       <p>Claude Code can then start a simulation of how users react to your text, wait for it and read the cited report, and every run also shows up in the Tellfold app.</p>
     </div>
 
@@ -107,12 +107,18 @@
     <p>There’s no Tellfold account and no API key to add. The text goes only to the AI tool you chose, and runs are saved in the app’s runs folder, by default <code>~/Library/<wbr>Application Support/<wbr>Tellfold/<wbr>runs</code>.</p>
 
     <h2>Add it to Claude Code</h2>
-    <p>Add the server for every project, then check that it’s connected:</p>
+    <p>The Tellfold plugin adds the MCP server and the <code>tellfold-simulate</code> skill in one step. The skill tells Claude when to use the tools, what size of run to start and how to sum up the result. In Claude Code:</p>
+    <div class="table-wrap">
+<pre>/plugin marketplace add NarekManukyan/tellfold
+/plugin install tellfold@tellfold</pre>
+    </div>
+    <p><code>/mcp</code> should then list <code>plugin:tellfold:tellfold</code> as connected. The plugin starts the binary inside <code>/Applications/Tellfold.app</code> (Tellfold 0.5.0 or later).</p>
+    <p><strong>Or add it by hand.</strong> If Tellfold is somewhere else, add the server for every project with your own path, then check that it’s connected:</p>
     <div class="table-wrap">
 <pre>claude mcp add --scope user tellfold -- /Applications/Tellfold.app/Contents/Resources/engine/tellfold mcp
 claude mcp list</pre>
     </div>
-    <p>Then add the <code>tellfold-simulate</code> skill, which tells Claude when to use the tools, what size of run to start and how to sum up the result. It’s in the <a href="https://github.com/NarekManukyan/tellfold/tree/main/integrations/claude-code">integrations/claude-code</a> folder of the repository. From a copy of the repository:</p>
+    <p>Then copy the skill from the <a href="https://github.com/NarekManukyan/tellfold/tree/main/integrations/claude-code">integrations/claude-code</a> folder of the repository. From a copy of the repository:</p>
     <div class="table-wrap">
 <pre>mkdir -p ~/.claude/skills
 cp -R integrations/claude-code/skills/tellfold-simulate ~/.claude/skills/</pre>
